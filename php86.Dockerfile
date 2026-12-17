@@ -1,4 +1,4 @@
-FROM --platform=linux/amd64 php:8.6-fpm-alpine
+FROM --platform=linux/amd64 php:8.6.1-fpm-alpine
 
 RUN apk --update add \
     wget \
